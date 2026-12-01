@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.15)
-project(02_Singleton)
+project(Singleton)
 
 # 显式指定 C++ 标准
 set(CMAKE_CXX_STANDARD 14)
